@@ -515,7 +515,7 @@ id,name,type,attribute,level,atk,def,img_url
 7392745,Chewbone,Zombie,EARTH,3.0,300.0,300.0,https://images.ygoprodeck.com/images/cards_cropped/7392745.jpg
 7407724,Erica the Rikka Fairy,Plant,WATER,6.0,2400.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/7407724.jpg
 7409792,Dynatherium,Beast,WIND,4.0,1600.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/7409792.jpg
-7428507,Burial Summit Trirealm Rift Helheim,Psychic,EARTH,6.0,2400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/7428507.jpg
+7428507,Trirealm Rift Gorging Gorge,Psychic,EARTH,6.0,2400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/7428507.jpg
 7443908,Hayate the Earth Star,Warrior,EARTH,5.0,2100.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/7443908.jpg
 7445307,Dual Assembwurm,Cyberse,DARK,8.0,2800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/7445307.jpg
 7459013,"Zure, Knight of Dark World",Fiend,DARK,4.0,1800.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/7459013.jpg
@@ -602,7 +602,7 @@ id,name,type,attribute,level,atk,def,img_url
 8495780,Deep Sea Artisan,Sea Serpent,WATER,1.0,0.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/8495780.jpg
 8508055,Chu-Ske the Mouse Fighter,Beast,EARTH,3.0,1200.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/8508055.jpg
 8512558,Utopic Onomatopoeia,Warrior,LIGHT,4.0,1500.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/8512558.jpg
-8540055,Trirealm Rift of Blue Tuonela,Psychic,WATER,3.0,300.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/8540055.jpg
+8540055,Trirealm Rift Blizzards,Psychic,WATER,3.0,300.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/8540055.jpg
 8567955,Balancer Lord,Cyberse,LIGHT,4.0,1700.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/8567955.jpg
 8571567,Blackwing - Shamal the Sandstorm,Winged Beast,DARK,4.0,1600.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/8571567.jpg
 8576764,Gluttonous Reptolphin Greethys,Fish,WATER,3.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/8576764.jpg
@@ -711,7 +711,7 @@ id,name,type,attribute,level,atk,def,img_url
 10000040,Holactie the Creator of Light,Creator God,DIVINE,12.0,-1.0,-1.0,https://images.ygoprodeck.com/images/cards_cropped/10000040.jpg
 10000080,The Winged Dragon of Ra - Sphere Mode,Divine-Beast,DIVINE,10.0,-1.0,-1.0,https://images.ygoprodeck.com/images/cards_cropped/10000080.jpg
 10000090,The Winged Dragon of Ra - Immortal Phoenix,Divine-Beast,DIVINE,10.0,4000.0,4000.0,https://images.ygoprodeck.com/images/cards_cropped/10000090.jpg
-10007434,Zenet Prophet - Amenhotep,Zombie,LIGHT,4.0,0.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/10007434.jpg
+10007434,Zenet Revelator Amenhotep,Zombie,LIGHT,4.0,0.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/10007434.jpg
 10024317,Parametalfoes Melcaster,Psychic,FIRE,7.0,2000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/10024317.jpg
 10026986,Worm King,Reptile,LIGHT,8.0,2700.0,1100.0,https://images.ygoprodeck.com/images/cards_cropped/10026986.jpg
 10028593,Reborn Tengu,Beast-Warrior,WIND,4.0,1700.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/10028593.jpg
@@ -759,7 +759,7 @@ id,name,type,attribute,level,atk,def,img_url
 10591919,Morphtronic Scopen,Machine,LIGHT,3.0,800.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/10591919.jpg
 10598400,Zarigun,Aqua,WATER,2.0,600.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/10598400.jpg
 10604644,"Therion ""King"" Regulus",Machine,EARTH,8.0,2800.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/10604644.jpg
-10611873,Raise Moon Lamp Croucier,Dragon,FIRE,7.0,2800.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/10611873.jpg
+10611873,"Kulshe, the Beacon of Raise Moon",Dragon,FIRE,7.0,2800.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/10611873.jpg
 10642488,Vic Viper T301,Machine,LIGHT,4.0,1200.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/10642488.jpg
 10673071,"Virakam, the Divine Spirit of Artifice",Illusion,LIGHT,3.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/10673071.jpg
 10698416,Krawler Ranvier,Insect,EARTH,2.0,1100.0,900.0,https://images.ygoprodeck.com/images/cards_cropped/10698416.jpg
@@ -781,7 +781,7 @@ id,name,type,attribute,level,atk,def,img_url
 10859908,Holograh,Machine,EARTH,3.0,1100.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/10859908.jpg
 10860121,Bujingi Pavo,Winged Beast,LIGHT,4.0,1700.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/10860121.jpg
 10875327,Earthbound Immortal Aslla piscu,Winged Beast,DARK,10.0,2500.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/10875327.jpg
-10884847,Zenetmes Nekhbet,Zombie,DARK,6.0,2800.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/10884847.jpg
+10884847,Zenet-Mose Nekhbet,Zombie,DARK,6.0,2800.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/10884847.jpg
 10928224,Amazoness Baby Tiger,Beast,EARTH,2.0,500.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/10928224.jpg
 10949074,Anotherverse Stratios,Warrior,EARTH,8.0,2500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/10949074.jpg
 10963799,Barrier Statue of the Torrent,Aqua,WATER,4.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/10963799.jpg
@@ -814,7 +814,7 @@ id,name,type,attribute,level,atk,def,img_url
 11321183,Dark Blade,Warrior,DARK,4.0,1800.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/11321183.jpg
 11324436,Electric Snake,Thunder,LIGHT,3.0,800.0,900.0,https://images.ygoprodeck.com/images/cards_cropped/11324436.jpg
 11327848,Master's Diploman,Machine,DARK,5.0,2000.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/11327848.jpg
-11333460,Raise Moon Elegance Carol,Zombie,DARK,7.0,1400.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/11333460.jpg
+11333460,"Carol, the Elegance of Raise Moon",Zombie,DARK,7.0,1400.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/11333460.jpg
 11335209,"Duamutef, Blessing of Horus",Beast,WATER,8.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/11335209.jpg
 11366199,Dark Simorgh,Winged Beast,DARK,7.0,2700.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/11366199.jpg
 11375683,Tindangle Trinity,Fiend,DARK,4.0,0.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/11375683.jpg
@@ -2265,6 +2265,7 @@ id,name,type,attribute,level,atk,def,img_url
 30608985,Magical Undertaker,Spellcaster,DARK,2.0,400.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/30608985.jpg
 30646525,"Garlandolf, King of Destruction",Fiend,DARK,7.0,2500.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/30646525.jpg
 30655537,Cyber Falcon,Machine,WIND,4.0,1400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/30655537.jpg
+30656940,Marincess Azuri,Cyberse,WATER,3.0,1600.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/30656940.jpg
 30676200,Hero of the Ashened City,Pyro,DARK,7.0,2600.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/30676200.jpg
 30680659,Water Enchantress of the Temple,Spellcaster,WATER,3.0,1500.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/30680659.jpg
 30707994,Maximum Six,Warrior,EARTH,6.0,1900.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/30707994.jpg
@@ -2320,7 +2321,7 @@ id,name,type,attribute,level,atk,def,img_url
 31480215,Mecha Phantom Beast Warbluran,Machine,WIND,1.0,300.0,300.0,https://images.ygoprodeck.com/images/cards_cropped/31480215.jpg
 31516413,Hieratic Dragon of Nebthet,Dragon,LIGHT,5.0,2000.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/31516413.jpg
 31525442,Zolga the Prophet,Fairy,EARTH,4.0,1700.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/31525442.jpg
-31531914,Unchained Ogre Shma,Fiend,WATER,4.0,1500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/31531914.jpg
+31531914,Unchained Oni of Shyma,Fiend,WATER,4.0,1500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/31531914.jpg
 31533704,Mecha Phantom Beast Megaraptor,Machine,WIND,4.0,1900.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/31533704.jpg
 31553716,Spear Dragon,Dragon,WIND,4.0,1900.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/31553716.jpg
 31557782,Ancient Gear,Machine,EARTH,2.0,100.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/31557782.jpg
@@ -2482,7 +2483,7 @@ id,name,type,attribute,level,atk,def,img_url
 33746252,Majesty's Fiend,Fiend,LIGHT,6.0,2400.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/33746252.jpg
 33750025,Samsara Dragon,Dragon,LIGHT,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/33750025.jpg
 33776734,Winged Kuriboh LV9,Fairy,LIGHT,9.0,-1.0,-1.0,https://images.ygoprodeck.com/images/cards_cropped/33776734.jpg
-33822112,Mad Tempest Trirealm Rift Ploutonion,Psychic,WIND,7.0,2100.0,2800.0,https://images.ygoprodeck.com/images/cards_cropped/33822112.jpg
+33822112,Trirealm Rift Savage Storms,Psychic,WIND,7.0,2100.0,2800.0,https://images.ygoprodeck.com/images/cards_cropped/33822112.jpg
 33823832,Performapal Fire Mufflerlion,Beast,FIRE,3.0,800.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/33823832.jpg
 33833230,Performapal Seal Eel,Fish,WATER,1.0,100.0,100.0,https://images.ygoprodeck.com/images/cards_cropped/33833230.jpg
 33837653,Tenma the Sky Star,Warrior,LIGHT,5.0,2100.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/33837653.jpg
@@ -2550,7 +2551,7 @@ id,name,type,attribute,level,atk,def,img_url
 34614910,Cyclamen the Rikka Fairy,Plant,WATER,4.0,1800.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/34614910.jpg
 34620088,Gimmick Puppet Shadow Feeler,Machine,DARK,8.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/34620088.jpg
 34627841,Kaibaman,Warrior,LIGHT,3.0,200.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/34627841.jpg
-34645790,Trirealm Rift of Scarlet Naraka,Psychic,FIRE,4.0,1700.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/34645790.jpg
+34645790,Trirealm Rift Blaze,Psychic,FIRE,4.0,1700.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/34645790.jpg
 34659866,Darksea Rescue,Machine,DARK,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/34659866.jpg
 34680482,Madolche Anjelly,Fairy,EARTH,4.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/34680482.jpg
 34688023,Edge Imp Saw,Fiend,DARK,3.0,500.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/34688023.jpg
@@ -2612,7 +2613,7 @@ id,name,type,attribute,level,atk,def,img_url
 35638627,Worm Warlord,Reptile,LIGHT,6.0,2350.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/35638627.jpg
 35645105,Infinitrack Harvester,Machine,EARTH,2.0,0.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/35645105.jpg
 35712107,Monstrous Bird,Winged Beast,WIND,6.0,2000.0,1900.0,https://images.ygoprodeck.com/images/cards_cropped/35712107.jpg
-35761342,Trirealm Rift of Emptiness Gehenna,Psychic,DARK,1.0,100.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/35761342.jpg
+35761342,Trirealm Rift Hollows,Psychic,DARK,1.0,100.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/35761342.jpg
 35763582,Lunalight Silver Hound,Beast-Warrior,DARK,3.0,1400.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/35763582.jpg
 35770983,Dinowrestler Martial Ankylo,Dinosaur,EARTH,2.0,1000.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/35770983.jpg
 35781051,Arcana Force III - The Empress,Fairy,LIGHT,4.0,1300.0,1300.0,https://images.ygoprodeck.com/images/cards_cropped/35781051.jpg
@@ -3111,7 +3112,7 @@ id,name,type,attribute,level,atk,def,img_url
 42600274,Cyber Tutubon,Warrior,EARTH,5.0,1800.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/42600274.jpg
 42625254,Little D,Dinosaur,EARTH,3.0,1100.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/42625254.jpg
 42647539,Ryu-Kishin Clown,Fiend,DARK,2.0,800.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/42647539.jpg
-42651293,Primrose the Twin Rikka Fairy,Plant,WATER,8.0,2600.0,2600.0,https://images.ygoprodeck.com/images/cards_cropped/42651293.jpg
+42651293,Primrose the Rikka Fairy Duo,Plant,WATER,8.0,2600.0,2600.0,https://images.ygoprodeck.com/images/cards_cropped/42651293.jpg
 42679662,Evilswarm Azzathoth,Reptile,DARK,4.0,750.0,1950.0,https://images.ygoprodeck.com/images/cards_cropped/42679662.jpg
 42682609,Chrysalis Dolphin,Fish,WATER,2.0,400.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/42682609.jpg
 42685062,Emissary from Pandemonium,Fiend,EARTH,7.0,2600.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/42685062.jpg
@@ -3458,7 +3459,7 @@ id,name,type,attribute,level,atk,def,img_url
 47077697,"Urubonus, the Avatar of Malice",Reptile,DARK,5.0,2000.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/47077697.jpg
 47082621,Regenesis Overlord,Illusion,DARK,10.0,2500.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/47082621.jpg
 47084486,Vanity's Fiend,Fiend,DARK,6.0,2400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/47084486.jpg
-47095439,Zenetnakht Sphinx,Zombie,DARK,12.0,5000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/47095439.jpg
+47095439,Zenet-Nakhte Sphinx,Zombie,DARK,12.0,5000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/47095439.jpg
 47106439,Gishki Vision,Sea Serpent,WATER,2.0,700.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/47106439.jpg
 47111934,Worm Yagan,Reptile,LIGHT,4.0,1000.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/47111934.jpg
 47120245,Noble Knight Borz,Warrior,LIGHT,4.0,1700.0,900.0,https://images.ygoprodeck.com/images/cards_cropped/47120245.jpg
@@ -3486,7 +3487,7 @@ id,name,type,attribute,level,atk,def,img_url
 47507260,Mystic Swordsman LV2,Warrior,EARTH,2.0,900.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/47507260.jpg
 47556396,Subterror Behemoth Speleogeist,Fiend,EARTH,11.0,3000.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/47556396.jpg
 47558785,Mild Turkey,Winged Beast,FIRE,4.0,1000.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/47558785.jpg
-47605577,Raise Moon Starter Squeeze,Aqua,WATER,7.0,700.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/47605577.jpg
+47605577,"Squeeze, the New Moon of Raise Moon",Aqua,WATER,7.0,700.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/47605577.jpg
 47606319,Gigantes,Rock,EARTH,4.0,1900.0,1300.0,https://images.ygoprodeck.com/images/cards_cropped/47606319.jpg
 47643326,Lunar Rabbit Omajinai,Spellcaster,LIGHT,1.0,0.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/47643326.jpg
 47647354,"Rex, Ride Fur Hire",Dinosaur,WIND,5.0,2000.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/47647354.jpg
@@ -3501,7 +3502,7 @@ id,name,type,attribute,level,atk,def,img_url
 47754278,Infernal Dragon,Dragon,DARK,4.0,2000.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/47754278.jpg
 47795344,Naturia Hydrangea,Plant,EARTH,5.0,1900.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/47795344.jpg
 47826112,"Poseidra, the Atlantean Dragon",Sea Serpent,WATER,7.0,2800.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/47826112.jpg
-47828069,Raise Moon Wings Rapi,Beast,EARTH,7.0,700.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/47828069.jpg
+47828069,"Lapi, the Wings of Raise Moon",Beast,EARTH,7.0,700.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/47828069.jpg
 47829960,Chaosrider Gustaph,Warrior,WIND,4.0,1400.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/47829960.jpg
 47840168,Left-Hand Shark,Fish,WATER,3.0,1300.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/47840168.jpg
 47863787,Artifact Labrys,Fairy,LIGHT,5.0,2300.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/47863787.jpg
@@ -3858,7 +3859,7 @@ id,name,type,attribute,level,atk,def,img_url
 52707042,Libromancer Mystigirl,Fairy,LIGHT,4.0,1400.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/52707042.jpg
 52738610,Dance Princess of the Nekroz,Spellcaster,WATER,4.0,1600.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/52738610.jpg
 52768103,KA-2 Des Scissors,Machine,DARK,4.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/52768103.jpg
-52768390,Dark Creator,Fiend,DARK,10.0,3000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/52768390.jpg
+52768390,Lord of Darkness,Fiend,DARK,10.0,3000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/52768390.jpg
 52786469,Laval Warrior,Warrior,FIRE,4.0,1800.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/52786469.jpg
 52792430,Predaplant Spinodionaea,Plant,DARK,4.0,1800.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/52792430.jpg
 52800428,Fiend's Hand,Zombie,DARK,2.0,600.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/52800428.jpg
@@ -4477,7 +4478,7 @@ id,name,type,attribute,level,atk,def,img_url
 61011438,Brilliant Rose,Rock,LIGHT,2.0,500.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/61011438.jpg
 61019812,Red Duston,Fiend,FIRE,1.0,0.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/61019812.jpg
 61027400,Gunkan Suship Ikura,Aqua,FIRE,4.0,200.0,300.0,https://images.ygoprodeck.com/images/cards_cropped/61027400.jpg
-61033809,Sky Thunder Trirealm Rift Yomi,Psychic,LIGHT,5.0,1000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/61033809.jpg
+61033809,Trirealm Rift Havocs,Psychic,LIGHT,5.0,1000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/61033809.jpg
 61049315,Naturia Rosewhip,Plant,EARTH,3.0,400.0,1700.0,https://images.ygoprodeck.com/images/cards_cropped/61049315.jpg
 61052897,R-Genex Turing,Spellcaster,DARK,2.0,600.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/61052897.jpg
 61089209,Myutant Mist,Spellcaster,WIND,8.0,2700.0,2900.0,https://images.ygoprodeck.com/images/cards_cropped/61089209.jpg
@@ -4704,6 +4705,7 @@ id,name,type,attribute,level,atk,def,img_url
 64501875,Hibikime,Warrior,EARTH,4.0,1450.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/64501875.jpg
 64511793,Eyearmor,Warrior,EARTH,2.0,600.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/64511793.jpg
 64514622,Hieratic Seal of the Dragon King,Dragon,LIGHT,6.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/64514622.jpg
+64537714,The Dark Dragon Lord of Ultum,Dragon,EARTH,8.0,2000.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/64537714.jpg
 64538655,Sasuke Samurai #4,Warrior,WIND,4.0,1200.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/64538655.jpg
 64538914,Manticore of Smashing,Beast-Warrior,FIRE,6.0,2300.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/64538914.jpg
 64550682,Scrap Orthros,Beast,EARTH,4.0,1700.0,1100.0,https://images.ygoprodeck.com/images/cards_cropped/64550682.jpg
@@ -4745,6 +4747,7 @@ id,name,type,attribute,level,atk,def,img_url
 65056481,Satellarknight Alsahm,Warrior,LIGHT,4.0,1400.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/65056481.jpg
 65064143,Anti-Aircraft Flower,Plant,EARTH,3.0,0.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/65064143.jpg
 65100616,Link Infra-Flier,Cyberse,WIND,2.0,0.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/65100616.jpg
+65116919,Ghostrick Spunkie,Fiend,DARK,1.0,300.0,200.0,https://images.ygoprodeck.com/images/cards_cropped/65116919.jpg
 65149697,R-Genex Crusher,Machine,EARTH,2.0,800.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/65149697.jpg
 65155517,Speedroid Colonel Clackers,Machine,WIND,2.0,200.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/65155517.jpg
 65156847,Neo Flamvell Garuda,Pyro,FIRE,3.0,1200.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/65156847.jpg
@@ -4781,6 +4784,7 @@ id,name,type,attribute,level,atk,def,img_url
 65500515,Squirt Squid,Aqua,WATER,2.0,0.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/65500515.jpg
 65503206,Scrap Soldier,Warrior,EARTH,5.0,2100.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/65503206.jpg
 65504487,Toy Soldier,Warrior,LIGHT,4.0,1500.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/65504487.jpg
+65506471,Pritima the Infinity Cubic Vessel,Machine,EARTH,4.0,800.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/65506471.jpg
 65515667,Motor Kaiser,Machine,DARK,5.0,2000.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/65515667.jpg
 65518099,Qliphort Scout,Machine,EARTH,5.0,1000.0,2800.0,https://images.ygoprodeck.com/images/cards_cropped/65518099.jpg
 65549080,Mist Condor,Winged Beast,WIND,4.0,1400.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/65549080.jpg
@@ -4885,6 +4889,7 @@ id,name,type,attribute,level,atk,def,img_url
 67038874,Scrap Mind Reader,Machine,EARTH,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/67038874.jpg
 67045745,F.A. Sonic Meister,Machine,WIND,4.0,0.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/67045745.jpg
 67049542,Dark Bat,Winged Beast,WIND,3.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/67049542.jpg
+67050049,Marincess Ulpis,Cyberse,WATER,5.0,600.0,2400.0,https://images.ygoprodeck.com/images/cards_cropped/67050049.jpg
 67050396,Kozmo Goodwitch,Psychic,LIGHT,4.0,1800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/67050396.jpg
 67105242,Earthbound Spirit,Fiend,EARTH,4.0,500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/67105242.jpg
 67111213,Gishki Abyss,Fish,WATER,2.0,800.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/67111213.jpg
@@ -4992,7 +4997,7 @@ id,name,type,attribute,level,atk,def,img_url
 68535320,Fire Hand,Pyro,FIRE,4.0,1600.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/68535320.jpg
 68543408,Stardust Xiaolong,Dragon,LIGHT,1.0,100.0,100.0,https://images.ygoprodeck.com/images/cards_cropped/68543408.jpg
 68601507,Bujingi Crane,Winged Beast,LIGHT,4.0,1600.0,300.0,https://images.ygoprodeck.com/images/cards_cropped/68601507.jpg
-68625623,Unchained Malevolent Magistrate Kamura,Fiend,DARK,8.0,2000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/68625623.jpg
+68625623,Unchained Zealot - Kamra,Fiend,DARK,8.0,2000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/68625623.jpg
 68625727,Prediction Princess Petalelf,Fairy,EARTH,3.0,800.0,700.0,https://images.ygoprodeck.com/images/cards_cropped/68625727.jpg
 68638985,Slime Toad,Aqua,WATER,2.0,700.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/68638985.jpg
 68658728,Little Chimera,Beast,FIRE,2.0,600.0,550.0,https://images.ygoprodeck.com/images/cards_cropped/68658728.jpg
@@ -5172,7 +5177,7 @@ id,name,type,attribute,level,atk,def,img_url
 71107816,The Bistro Butcher,Fiend,DARK,4.0,1800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/71107816.jpg
 71108540,Invincible Demise Lord,Fiend,DARK,6.0,1300.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/71108540.jpg
 71133680,Mermail Abyssnerei,Aqua,WATER,3.0,1200.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/71133680.jpg
-71155456,Trirealm Rift of Sky Sheol,Psychic,LIGHT,2.0,1200.0,200.0,https://images.ygoprodeck.com/images/cards_cropped/71155456.jpg
+71155456,Trirealm Rift Heavens,Psychic,LIGHT,2.0,1200.0,200.0,https://images.ygoprodeck.com/images/cards_cropped/71155456.jpg
 71172240,Backlinker,Cyberse,DARK,3.0,1600.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/71172240.jpg
 71175527,"Pilica, Descendant of Gusto",Psychic,WIND,3.0,1000.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/71175527.jpg
 71181155,Phantom Beast Cross-Wing,Beast-Warrior,LIGHT,4.0,1300.0,1300.0,https://images.ygoprodeck.com/images/cards_cropped/71181155.jpg
@@ -5310,7 +5315,7 @@ id,name,type,attribute,level,atk,def,img_url
 72880377,Dark Hole Dragon,Dragon,DARK,8.0,3000.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/72880377.jpg
 72903645,Magna-Slash Dragon,Dragon,LIGHT,6.0,2400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/72903645.jpg
 72913666,Ghostrick Warwolf,Zombie,DARK,3.0,1400.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/72913666.jpg
-72921536,Comic Cat,Beast,DARK,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/72921536.jpg
+72921536,Animimicat,Beast,DARK,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/72921536.jpg
 72929454,Turtle Bird,Aqua,WATER,6.0,1900.0,1700.0,https://images.ygoprodeck.com/images/cards_cropped/72929454.jpg
 72989439,Black Luster Soldier - Envoy of the Beginning,Warrior,LIGHT,8.0,3000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/72989439.jpg
 72992744,Jester Lord,Spellcaster,DARK,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/72992744.jpg
@@ -5349,7 +5354,7 @@ id,name,type,attribute,level,atk,def,img_url
 73431236,Iron Blacksmith Kotetsu,Beast-Warrior,FIRE,2.0,500.0,500.0,https://images.ygoprodeck.com/images/cards_cropped/73431236.jpg
 73478096,Photon Emperor,Warrior,LIGHT,8.0,2800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/73478096.jpg
 73481154,Destroyer Golem,Rock,EARTH,4.0,1500.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/73481154.jpg
-73490148,Tauzenet Wadjet,Zombie,DARK,8.0,3200.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/73490148.jpg
+73490148,Tau-Zenet Adjat,Zombie,DARK,8.0,3200.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/73490148.jpg
 73490417,Jungle Dweller,Fiend,DARK,8.0,2500.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/73490417.jpg
 73511233,Performapal U Go Golem,Fiend,DARK,4.0,1600.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/73511233.jpg
 73534250,Blackwing - Tornado the Reverse Wind,Winged Beast,DARK,4.0,1000.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/73534250.jpg
@@ -5400,7 +5405,7 @@ id,name,type,attribute,level,atk,def,img_url
 74169516,Golem that Guards the Millennium Treasures,Rock,EARTH,6.0,2000.0,2200.0,https://images.ygoprodeck.com/images/cards_cropped/74169516.jpg
 74203495,PSY-Framegear Delta,Psychic,LIGHT,2.0,1200.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/74203495.jpg
 74210057,Texchanger,Cyberse,DARK,1.0,100.0,100.0,https://images.ygoprodeck.com/images/cards_cropped/74210057.jpg
-74212164,Raise Moon Blade Shayna,Warrior,WIND,7.0,2800.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/74212164.jpg
+74212164,"Sharna, the Blade of Raise Moon",Warrior,WIND,7.0,2800.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/74212164.jpg
 74277583,Brave Scizzar,Machine,DARK,4.0,1300.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/74277583.jpg
 74289646,Royal Rhino with Deceitful Dice,Beast,EARTH,1.0,600.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/74289646.jpg
 74298287,Mermail Abyssdine,Aqua,WATER,3.0,1000.0,200.0,https://images.ygoprodeck.com/images/cards_cropped/74298287.jpg
@@ -5491,7 +5496,7 @@ id,name,type,attribute,level,atk,def,img_url
 75745607,Hino-Kagu-Tsuchi,Pyro,FIRE,8.0,2800.0,2900.0,https://images.ygoprodeck.com/images/cards_cropped/75745607.jpg
 75771170,Arahime the Manifested Mikanko,Fairy,LIGHT,9.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/75771170.jpg
 75775867,Morphtronic Slingen,Machine,WIND,4.0,1200.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/75775867.jpg
-75787708,Odd-Eyes Pendulum Dragon of the Four Heavenly Dragons,Dragon,DARK,7.0,2500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/75787708.jpg
+75787708,"Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",Dragon,DARK,7.0,2500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/75787708.jpg
 75830094,Horus the Black Flame Dragon LV4,Dragon,FIRE,4.0,1600.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/75830094.jpg
 75850803,LaMoon,Spellcaster,LIGHT,5.0,1200.0,1700.0,https://images.ygoprodeck.com/images/cards_cropped/75850803.jpg
 75874514,Shining Star Dragon,Dragon,LIGHT,4.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/75874514.jpg
@@ -6108,7 +6113,7 @@ id,name,type,attribute,level,atk,def,img_url
 84477320,Dracotail Phryxul,Spellcaster,LIGHT,2.0,800.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/84477320.jpg
 84478195,Barrier Statue of the Abyss,Fiend,DARK,4.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/84478195.jpg
 84488827,Steelswarm Caucastag,Fiend,DARK,8.0,2800.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/84488827.jpg
-84512726,Zenet Prophet - Nefertari,Zombie,LIGHT,4.0,0.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/84512726.jpg
+84512726,Zenet Revelator Nefertari,Zombie,LIGHT,4.0,0.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/84512726.jpg
 84523092,Witchcrafter Haine,Spellcaster,DARK,7.0,2400.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/84523092.jpg
 84530620,Pahunder,Thunder,LIGHT,4.0,1300.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/84530620.jpg
 84539520,Amazoness Princess,Warrior,EARTH,3.0,1200.0,900.0,https://images.ygoprodeck.com/images/cards_cropped/84539520.jpg
@@ -6679,6 +6684,7 @@ id,name,type,attribute,level,atk,def,img_url
 92595545,Plasma Ball,Thunder,LIGHT,3.0,900.0,900.0,https://images.ygoprodeck.com/images/cards_cropped/92595545.jpg
 92595825,Twilight Rose Black Knight,Plant,DARK,3.0,1000.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/92595825.jpg
 92597893,"Feedran, the Winds of Mischief",Dragon,WIND,3.0,1700.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/92597893.jpg
+92600528,Ghostrick Lich,Zombie,DARK,3.0,1500.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/92600528.jpg
 92609670,Heroic Challenger - Ambush Soldier,Warrior,EARTH,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/92609670.jpg
 92610868,ReSolfachord Dreamia,Fairy,WIND,2.0,600.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/92610868.jpg
 92644052,Performapal Duelist Extraordinaire,Spellcaster,LIGHT,4.0,1800.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/92644052.jpg
@@ -6752,6 +6758,7 @@ id,name,type,attribute,level,atk,def,img_url
 93509766,Kyoro Ryu-Ge Kaiva,Dinosaur,EARTH,10.0,3000.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/93509766.jpg
 93542102,Morphtronic Celfon,Machine,EARTH,1.0,100.0,100.0,https://images.ygoprodeck.com/images/cards_cropped/93542102.jpg
 93543806,Chronomaly Sol Monolith,Rock,EARTH,6.0,600.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/93543806.jpg
+93545757,Aqua Leviathan @Marincess,Cyberse,WATER,7.0,2300.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/93545757.jpg
 93553943,Man Eater,Plant,EARTH,2.0,800.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/93553943.jpg
 93581434,Gouki Ringtrainer,Warrior,EARTH,1.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/93581434.jpg
 93612434,Double Disruptor Dragon,Dragon,DARK,8.0,2500.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/93612434.jpg
@@ -6853,7 +6860,7 @@ id,name,type,attribute,level,atk,def,img_url
 95090813,Koa'ki Meiru War Arms,Warrior,EARTH,4.0,1400.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/95090813.jpg
 95091919,Prototype Psychic Blaster,Psychic,EARTH,6.0,2000.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/95091919.jpg
 95132593,Hecahands Gaigas,Illusion,DARK,7.0,1200.0,2800.0,https://images.ygoprodeck.com/images/cards_cropped/95132593.jpg
-95136979,Unchained Ogre Shara,Fiend,FIRE,4.0,1500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/95136979.jpg
+95136979,Unchained Oni of Shara,Fiend,FIRE,4.0,1500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/95136979.jpg
 95166228,Grasschopper,Insect,EARTH,5.0,2350.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/95166228.jpg
 95174353,Ameba,Aqua,WATER,1.0,300.0,350.0,https://images.ygoprodeck.com/images/cards_cropped/95174353.jpg
 95178994,Giant Germ,Fiend,DARK,2.0,1000.0,100.0,https://images.ygoprodeck.com/images/cards_cropped/95178994.jpg
@@ -7179,17 +7186,36 @@ id,name,type,attribute,level,atk,def,img_url
 99913726,Predaplant Drosophyllum Hydra,Plant,DARK,5.0,800.0,2300.0,https://images.ygoprodeck.com/images/cards_cropped/99913726.jpg
 99937011,Mudora the Sword Oracle,Fairy,EARTH,4.0,1500.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/99937011.jpg
 99946920,"Taotie, Shadow of the Yang Zing",Wyrm,DARK,5.0,2200.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/99946920.jpg
-100350263,The Dark Dragon Lord of Ultum,Dragon,EARTH,8.0,2000.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/100350263.jpg
-100460001,Pritima the Infinity Cubic Vessel,Machine,EARTH,4.0,800.0,800.0,https://images.ygoprodeck.com/images/cards_cropped/100460001.jpg
-100460026,Marincess Azuri,Cyberse,WATER,3.0,1600.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/100460026.jpg
-100460027,Marincess Ulpis,Cyberse,WATER,5.0,600.0,2400.0,https://images.ygoprodeck.com/images/cards_cropped/100460027.jpg
-100460028,Aqua Leviathan @Marincess,Cyberse,WATER,7.0,2300.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/100460028.jpg
-100460050,Ghostrick Lich,Zombie,DARK,3.0,1500.0,600.0,https://images.ygoprodeck.com/images/cards_cropped/100460050.jpg
+100296303,Spellbook Genius of Prophecy,Spellcaster,WATER,2.0,500.0,400.0,https://images.ygoprodeck.com/images/cards_cropped/100296303.jpg
 100461000,"Diabellstar, the Seeker of Sinful Spoils",Spellcaster,DARK,7.0,2500.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/100461000.jpg
 100461001,"Buster Blader, the One Who Surpasses the Limits",Warrior,EARTH,8.0,2600.0,2300.0,https://images.ygoprodeck.com/images/cards_cropped/100461001.jpg
+100461101,Arcana Force VIII - The Strength,Fairy,LIGHT,5.0,1800.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/100461101.jpg
+100462003,"Endymion, the Lord of Magistus",Spellcaster,DARK,7.0,2700.0,1700.0,https://images.ygoprodeck.com/images/cards_cropped/100462003.jpg
 100462004,Magistus Witchcrafter Aruru,Spellcaster,LIGHT,8.0,2800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/100462004.jpg
+100463001,"Obelisk the Tormentor, the Pharaoh's Memory",Divine-Beast,DIVINE,10.0,4000.0,4000.0,https://images.ygoprodeck.com/images/cards_cropped/100463001.jpg
 100463002,Gandora-X the Blackmetal Rampaging Dragon,Dragon,DARK,8.0,0.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/100463002.jpg
+100463003,Illusion Palladium Oracle Mahad,Spellcaster,LIGHT,7.0,2500.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/100463003.jpg
+100464001,Minjal Khery Hebet,Zombie,DARK,6.0,1900.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/100464001.jpg
+100464002,Black Shasta,Dinosaur,WATER,6.0,1200.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/100464002.jpg
+100465001,Bau the Black Dog Beast,Beast,DARK,4.0,1800.0,1200.0,https://images.ygoprodeck.com/images/cards_cropped/100465001.jpg
+100465004,Cyber Struve,Machine,LIGHT,6.0,2400.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/100465004.jpg
+100465005,Cyber Thuban,Machine,LIGHT,5.0,2100.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/100465005.jpg
+100465006,Cyber Alnair,Machine,LIGHT,4.0,1000.0,1600.0,https://images.ygoprodeck.com/images/cards_cropped/100465006.jpg
+100465007,Cyber Alsafi,Machine,LIGHT,4.0,0.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/100465007.jpg
+100465008,Infernity Spear Bearer,Fiend,DARK,3.0,1100.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/100465008.jpg
+100465009,Infernity Shield Bearer,Fiend,DARK,3.0,0.0,1100.0,https://images.ygoprodeck.com/images/cards_cropped/100465009.jpg
+100465012,Rainbow Spider,Insect,LIGHT,4.0,1700.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/100465012.jpg
+100465013,Beetle Gardna,Insect,EARTH,4.0,0.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/100465013.jpg
+100465019,"Rogue, the Dagger of Endymion",Spellcaster,FIRE,3.0,1500.0,200.0,https://images.ygoprodeck.com/images/cards_cropped/100465019.jpg
+100465020,Protector of the Grand Tower,Spellcaster,LIGHT,7.0,2500.0,2100.0,https://images.ygoprodeck.com/images/cards_cropped/100465020.jpg
 101304014,Elvennotes Regina,Spellcaster,WIND,6.0,2000.0,1800.0,https://images.ygoprodeck.com/images/cards_cropped/101304014.jpg
+101403081,"Nahar-Dex, Driver of the Seven Swords",Dragon,DARK,7.0,2000.0,3000.0,https://images.ygoprodeck.com/images/cards_cropped/101403081.jpg
+101404001,"Blue-Eyes Alternative White Dragon, the Guided Phantom Beast",Dragon,LIGHT,8.0,3000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/101404001.jpg
+101404002,Krystal Cloud Dragon,Dragon,LIGHT,6.0,2500.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/101404002.jpg
+101404003,Assault Slash Wyvern,Dragon,LIGHT,4.0,1800.0,1000.0,https://images.ygoprodeck.com/images/cards_cropped/101404003.jpg
+101404004,Saggi the Dark Sacrifice Clown,Spellcaster,DARK,3.0,600.0,1500.0,https://images.ygoprodeck.com/images/cards_cropped/101404004.jpg
+101404022,White-Horned Buster Dragon,Dragon,DARK,10.0,4000.0,1400.0,https://images.ygoprodeck.com/images/cards_cropped/101404022.jpg
+101404027,Blue-Eyes Chaos MAXIMUM Dragon,Dragon,DARK,8.0,4000.0,0.0,https://images.ygoprodeck.com/images/cards_cropped/101404027.jpg
 501000000,Ulevo,Winged Beast,EARTH,10.0,3000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/501000000.jpg
 501000001,Meteo the Matchless,Beast-Warrior,DARK,8.0,2400.0,2000.0,https://images.ygoprodeck.com/images/cards_cropped/501000001.jpg
 501000002,King of Destruction - Xexex,Fiend,DARK,10.0,3000.0,2500.0,https://images.ygoprodeck.com/images/cards_cropped/501000002.jpg
